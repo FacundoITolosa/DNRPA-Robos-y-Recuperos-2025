@@ -1,0 +1,17 @@
+Variable,Descripción
+tramite_tipo,"Indica si es una ""Denuncia de Robo"" o ""Comunicación de Recupero""."
+tramite_fecha,Fecha en la que se realizó el trámite (necesita conversión a datetime).
+fecha_inscripcion_inicial,Fecha de patentamiento original del vehículo.
+registro_seccional_descripcion,Nombre de la oficina donde está radicado el vehículo (indica la zona).
+registro_seccional_provincia,Provincia de radicación del vehículo.
+automotor_origen,"Indica si el vehículo es Nacional, Importado o de Protocolo."
+automotor_anio_modelo,El año de fabricación/modelo del vehículo.
+automotor_tipo_descripcion,"Categoría del vehículo (Sedán, Rural, Pick-up, etc.)."
+automotor_marca_descripcion,"Marca del vehículo (ej: Volkswagen, Fiat, Ford)."
+automotor_modelo_descripcion,Nombre específico del modelo.
+automotor_uso_descripcion,"Uso declarado del vehículo (ej: Privado, Público)."
+titular_tipo_persona,Si el dueño es Persona Física o Jurídica.
+titular_domicilio_localidad,Localidad de residencia del titular.
+titular_genero,Género del titular registrado.
+titular_anio_nacimiento,Año de nacimiento del dueño (útil para calcular edad).
+titular_porcentaje_titularidad,Porcentaje del bien que pertenece al titular.
